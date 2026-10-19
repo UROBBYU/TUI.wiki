@@ -898,7 +898,7 @@ Builds a terminal-ready string by concatenating the fragments in order. [Style](
 > For example, if you use run\
 > `stylize({ color: 'red', bold: true }, 'Err: ', { color: 'yellow' }, 'Not Found')`\
 > both parts of the output will be bold:\
-> ${\textbf{\color{red}Err:\space\color{yellow}{Not\space Found}}}$.
+> ${\textbf{\color{red}{Err: }\color{yellow}{Not Found}}}$
 
 <details><summary>Example:</summary>
 
