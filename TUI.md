@@ -1,5 +1,3 @@
-# TUI
-
 `TUI` provides low-level control over terminal input and output, cursor movement, screen buffers, and ANSI styling. It does not provide widgets, layout, focus management, or automatic rendering: your application draws and updates its own interface.
 
 ```TS
