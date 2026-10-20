@@ -898,6 +898,14 @@ Builds a terminal-ready string by concatenating the fragments in order. [Style](
 > both parts of the output will be bold:\
 > ${\textbf{\color{red}{Err: }\color{yellow}{Not Found}}}$
 
+> $\color{#ff0000}\textsf{Err: }\color{#ffff00}\textsf{Not Found}$
+
+> $$\color{#ff0000}\textsf{Err: }\color{#ffff00}\textsf{Not Found}$$
+
+$\color{#ff0000}\textsf{Err: }\color{#ffff00}\textsf{Not Found}$
+
+$$\color{#ff0000}\textsf{Err: }\color{#ffff00}\textsf{Not Found}$$
+
 <details><summary>Example:</summary>
 
 ```TS
